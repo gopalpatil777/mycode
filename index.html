@@ -1,0 +1,194 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>F.Y.B.Sc. Timetable</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&display=swap" rel="stylesheet" />
+  <style>
+    body {
+      font-family: "Poppins", sans-serif;
+      /* --- SOLID BACKGROUND COLOR --- */
+      background-color: #e8ccff;
+    }
+    /* --- USER'S CUSTOM COLORS --- */
+    /* Default background color for all table cells */
+    .timetable-table th,
+    .timetable-table td {
+      background-color: #ccfff2;
+      border-color: #e8ccff;
+      border-width: 5px;
+    }
+    /* Highlight color for the current day and time slot */
+    .highlight-day-time {
+      background-color: #e8ccff !important;
+    }
+    /* Highlight color for the current class cell */
+    .highlight-cell {
+      background-color: #e8ccff !important;
+    }
+  </style>
+</head>
+
+<body class="text-gray-800 p-4 md:p-8">
+
+  <div class="max-w-7xl mx-auto">
+    <!-- Header Information -->
+    <div class="mb-6 bg-white p-4 rounded-lg shadow-sm border border-gray-200">
+      <h1 class="text-xl md:text-2xl font-bold" style="color: teal;">S.S.M.M. College - F.Y.B.Sc. Timetable</h1>
+      <p class="text-xs text-gray-500 mt-1">
+        Academic Year 2025-2026
+      </p>
+      <p class="text-xs text-gray-400 mt-2">
+        <span class="font-semibold">Note:</span> Welcome to on timetable
+      </p>
+    </div>
+
+    <!-- Timetable Container -->
+    <div class="bg-white rounded-lg shadow-sm border-gray-200">
+      <!-- Added 'timetable-table' class to apply custom colors -->
+      <table class="timetable-table w-full text-center text-xs sm:text-sm md:text-base border-collapse">
+        <thead>
+          <tr>
+            <th class="px-1 py-2 sm:p-3 w-20 sm:w-28">Time</th>
+            <th data-day="1" class="px-1 py-2 sm:p-3">Monday</th>
+            <th data-day="2" class="px-1 py-2 sm:p-3">Tuesday</th>
+            <th data-day="3" class="px-1 py-2 sm:p-3">Wednesday</th>
+            <th data-day="4" class="px-1 py-2 sm:p-3">Thursday</th>
+            <th data-day="5" class="px-1 py-2 sm:p-3">Friday</th>
+            <th data-day="6" class="px-1 py-2 sm:p-3">Saturday</th>
+          </tr>
+        </thead>
+        <tbody>
+          <!-- Time Slot 1: 07:30 - 08:30 -->
+          <tr>
+            <th data-slot="t1" class="px-1 py-2 sm:p-3 font-medium">07:30 - 08:30</th>
+            <td data-day="1" data-slot="t1" class="px-1 py-2 sm:p-3">OE-1 (SEM-I)<br>OE-2 (SEM-II)</td>
+            <td data-day="2" data-slot="t1" class="px-1 py-2 sm:p-3">OE-1 (SEM-I)<br>OE-2 (SEM-II)</td>
+            <td data-day="3" data-slot="t1" class="px-1 py-2 sm:p-3">IKS (SEM-I) (XYZ)<br>OE-2 (SEM-II)</td>
+            <td data-day="4" data-slot="t1" class="px-1 py-2 sm:p-3">IKS (SEM-I) (XYZ)<br>OE-2 (SEM-II)</td>
+            <td data-day="5" data-slot="t1" class="px-1 py-2 sm:p-3">VEC-1 EN (XYZ) SEM I<br>VEC-2 CL (XYZ) SEM-II</td>
+            <td data-day="6" data-slot="t1" class="px-1 py-2 sm:p-3">VEC-1 EN (XYZ) SEM I<br>VEC-2 CL (XYZ) SEM-II</td>
+          </tr>
+          <!-- Time Slot 2: 08:30 - 09:30 -->
+          <tr>
+            <th data-slot="t2" class="px-1 py-2 sm:p-3 font-medium">08:30 - 09:30</th>
+            <td data-day="1" data-slot="t2" class="px-1 py-2 sm:p-3">MATH / ZOO<br>(---/PLR)</td>
+            <td data-day="2" data-slot="t2" class="px-1 py-2 sm:p-3">MATH / ZOO<br>(---/PLR)</td>
+            <td data-day="3" data-slot="t2" class="px-1 py-2 sm:p-3">CHEM (SED)</td>
+            <td data-day="4" data-slot="t2" class="px-1 py-2 sm:p-3">CHEM (SDD)</td>
+            <td data-day="5" data-slot="t2" class="px-1 py-2 sm:p-3">STAT.</td>
+            <td data-day="6" data-slot="t2" class="px-1 py-2 sm:p-3">STAT.</td>
+          </tr>
+          <!-- Time Slot 3: 09:30 - 10:30 -->
+          <tr>
+            <th data-slot="t3" class="px-1 py-2 sm:p-3 font-medium">09:30 - 10:30</th>
+            <td data-day="1" data-slot="t3" class="px-1 py-2 sm:p-3">PHY (SBP/ASG)</td>
+            <td data-day="2" data-slot="t3" class="px-1 py-2 sm:p-3">PHY (SBP/ASG)</td>
+            <td data-day="3" data-slot="t3" class="px-1 py-2 sm:p-3">COMP / BOT</td>
+            <td data-day="4" data-slot="t3" class="px-1 py-2 sm:p-3">COMP / BOT</td>
+            <td data-day="5" data-slot="t3" class="px-1 py-2 sm:p-3">AEC (XYZ)</td>
+            <td data-day="6" data-slot="t3" class="px-1 py-2 sm:p-3">AEC (XYZ)</td>
+          </tr>
+          <!-- Time Slot 4: 10:30 - 02:30 -->
+          <tr>
+            <th data-slot="t4" class="px-1 py-2 sm:p-3 font-medium">10:30 - 02:30</th>
+            <td data-day="1" data-slot="t4" class="px-1 py-2 sm:p-3 font-bold text-teal-700">PRACTICALS ONWARDS</td>
+            <td data-day="2" data-slot="t4" class="px-1 py-2 sm:p-3 font-bold text-teal-700">PRACTICALS ONWARDS</td>
+            <td data-day="3" data-slot="t4" class="px-1 py-2 sm:p-3 font-bold text-teal-700">PRACTICALS ONWARDS</td>
+            <td data-day="4" data-slot="t4" class="px-1 py-2 sm:p-3 font-bold text-teal-700">PRACTICALS ONWARDS</td>
+            <td data-day="5" data-slot="t4" class="px-1 py-2 sm:p-3">
+              CC<br>
+              AEC (XYZ)<br>
+              OJT SEM-II
+            </td>
+            <td data-day="6" data-slot="t4" class="px-1 py-2 sm:p-3">
+              CC<br>
+              AEC (XYZ)<br>
+              OJT SEM-II
+            </td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="mt-4">
+      
+    </div>
+  </div>
+
+  <script>
+    function highlightCurrentTime() {
+      // --- CSS classes for highlighting (now using custom classes from <style> tag) ---
+      const highlightDayClass = 'highlight-day-time';
+      const highlightTimeClass = 'highlight-day-time';
+      const highlightCellClass = 'highlight-cell';
+
+      // --- Clear previous highlights ---
+      document.querySelectorAll('[data-day], [data-slot], td').forEach(el => {
+        el.classList.remove(highlightDayClass, highlightTimeClass, highlightCellClass);
+      });
+
+      // --- Get current time information ---
+      const now = new Date();
+      const day = now.getDay(); // 0=Sun, 1=Mon, ..., 6=Sat
+      const hours = now.getHours();
+      const minutes = now.getMinutes();
+      const currentTimeInMinutes = hours * 60 + minutes;
+
+      // --- Highlight current day header ---
+      if (day >= 1 && day <= 6) {
+        const dayHeader = document.querySelector(`th[data-day="${day}"]`);
+        if (dayHeader) {
+          dayHeader.classList.add(highlightDayClass);
+        }
+      }
+
+      // --- Determine the current time slot ---
+      let currentSlot = null;
+
+      // Slot 1: 07:30 - 08:30 (450 - 510 mins)
+      if (currentTimeInMinutes >= 7 * 60 + 30 && currentTimeInMinutes < 8 * 60 + 30) {
+        currentSlot = "t1";
+      } 
+      // Slot 2: 08:30 - 09:30 (510 - 570 mins)
+      else if (currentTimeInMinutes >= 8 * 60 + 30 && currentTimeInMinutes < 9 * 60 + 30) {
+        currentSlot = "t2";
+      } 
+      // Slot 3: 09:30 - 10:30 (570 - 630 mins)
+      else if (currentTimeInMinutes >= 9 * 60 + 30 && currentTimeInMinutes < 10 * 60 + 30) {
+        currentSlot = "t3";
+      } 
+      // Slot 4: 10:30 - 02:30 PM (14:30) (630 - 870 mins)
+      else if (currentTimeInMinutes >= 10 * 60 + 30 && currentTimeInMinutes < 14 * 60 + 30) {
+        currentSlot = "t4";
+      }
+
+      // --- Highlight current time slot and class cell ---
+      if (currentSlot && day >= 1 && day <= 6) {
+        const timeHeader = document.querySelector(`th[data-slot="${currentSlot}"]`);
+        const currentCell = document.querySelector(`td[data-day="${day}"][data-slot="${currentSlot}"]`);
+
+        if (timeHeader) {
+          timeHeader.classList.add(highlightTimeClass);
+        }
+        if (currentCell) {
+          currentCell.classList.add(highlightCellClass);
+        }
+      }
+    }
+
+    // Initial highlight when the page loads
+    highlightCurrentTime();
+
+    // Update every 15 seconds
+    setInterval(highlightCurrentTime, 15000);
+  </script>
+
+</body>
+
+</html>
